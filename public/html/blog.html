@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/blog.css">
+</head>
+<body>
+    <H1>Registre sus tareas y lleve un control a diario</H1>
+    <section class="container-perfil">
+        <div class="perfil">
+            <button id="show_user" class="edit-perfil">😎</button>
+            <p>Perfil</p>
+        </div>
+        <div id="usuario" class="usuario" style="display: none;">
+            <ul id="datos-user">
+            </ul>
+            <form id="form-user">
+                <label for="usuario">usuario</label>
+                <input type="text" id="edit_nombre">
+                <label for="contraseña">contraseña</label>
+                <input type="password" id="edit_contraseña">
+                <label for="correo">Correo</label>
+                <input type="email" id="edit_correo">
+                <button type="submit" class="guardar">guardar</button>
+            </form>
+        </div>
+    </section>
+    <section class="container-regBlog">
+        <button id="btn_register">➕agregar block</button>
+        <form id="form_blog" style="display: none;">
+            <p>Mi Tarea</p>
+            <input type="hidden" id="id-tarea">
+            <label for="titulo">Titulo</label>
+            <input type="text" id="titulo">
+
+            <label for="contenido">contenido</label>
+            <textarea  id="contenido"></textarea>
+
+            <label for="fecha_cul">Fecha de culminacion</label>
+            <input type="date" id="fecha_cul">
+            <input type="submit">
+        </form>
+    </section>
+    <section class="list_tareas">
+        <h2>Lista de tareas</h2>
+        <table>
+            <tr>
+                <th>ID</th><th>Titulo</th><th>Contenido</th><th>Fecha De Inicio</th><th>Fecha de culminación</th><th>funcionalidades</th>
+            </tr>
+            <tbody id="list_tareas"></tbody>
+        </table>        
+    </section>
+    <script src="../js/blog.js" defer></script>
+</body>
+</html>

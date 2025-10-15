@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>organiza tareas</title>
+    <link rel="stylesheet" href="/css/index.css">
+</head>
+<body>
+    <section class="section-title">
+        <h1>Mi Bloc de Tareas – Organiza tu día, alcanza tus metas</h1>
+        <img src="/imegenes/bolg.jpg">
+        <div class="section-parrafo">
+            <p>"Un espacio personal para anotar, gestionar y dar seguimiento a mis tareas diarias de forma simple y visual. Aquí puedo organizar mis pendientes, marcar lo que ya completé y mantenerme enfocado en lo que realmente importa. Un bloc minimalista, moderno y accesible desde cualquier lugar."</p>
+        </div>
+    </section>
+    <section class="container-formulario">
+        <p class="frase-form">✨ Organiza tus ideas, simplifica tus tareas. ✨</p>
+            <form id="form_register"  class="form-register" style="display: none;">
+                <h3>Registro</h3>
+                <label for="usuario">usuario</label>
+                <input type="text" id="reg_nombre">
+                <label for="contraseña">contraseña</label>
+                <input type="password" id="reg_contraseña">
+                <label for="correo">Correo</label>
+                <input type="email" id="reg_correo">
+                <div>
+                    <button  id="btn_register">Regitrarse</button>
+                    <button type="button" id="show_login">Iniciar Sesion</button>
+                </div>
+            </form>
+            
+            <form id="form_login" class="form-login">
+                <h3>Iniciar Sesion</h3>
+                <label for="usuario">usuario</label>
+                <input type="text" id="log_nombre">
+                <label for="contraseña">contraseña</label>
+                <input type="password" id="log_contraseña">
+                <div>
+                    <button id="btn_iniciar">Iniciar</button>
+                    <button type="button" id="show_register">Registrate</button>
+                </div>
+            </form>
+            <script src="/js/users.js" defer></script>
+    </section>
+
+    <!-- Contenedor de tarjetas -->
+    <section class="container-cards">
+        <div class="card card-1">
+            <h3>📌 Tareas Prioritarias</h3>
+            <p>Visualiza tus tareas más importantes y no dejes que nada se quede pendiente.</p>
+        </div>
+        <div class="card card-2">
+            <h3>⏱️ Recordatorios</h3>
+            <p>Configura tus recordatorios y mantén tu día bajo control con eficiencia.</p>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-container">
+            <p>© 2025 - Mi Bloc de Tareas</p>
+            <div class="socials">
+                <a href="#" target="_blank">🌐 Web</a>
+                <a href="#" target="_blank">🐦 Twitter</a>
+                <a href="#" target="_blank">📷 Instagram</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

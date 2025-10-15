@@ -1,0 +1,207 @@
+*{
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    background-color: #E7FEFB;
+    font-family: sans-serif;
+}
+h1{
+    text-align: center;
+    font-size: 27px;
+    color: #96d7df;
+    text-shadow: 2px 2px 6px #009;
+    padding: 5%;
+    margin: auto;
+}
+.container-perfil{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+/*perfil*/
+.edit-perfil{
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+}
+.container-perfil{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.perfil{
+    width: 200px;
+    text-align: center;
+}
+.usuario{
+    background-color: rgb(169, 169, 227);
+    color: #093727;
+    width: 200px;
+    border: 2px solid #f1c274;
+    border-radius: 6px;
+    padding: 9px;
+    box-shadow: 0px 0px 12px #009;
+}
+/* FORMULARIO DE USUARIO SIN FLEX - TODO EN BLOCK */
+#form-user {
+    display: block;       
+    width: 100%;          
+}
+
+#form-user label {
+    display: block;
+    font-weight: bold;
+    margin: 8px 0 4px;
+}
+
+#form-user input {
+    display: block;
+    width: 100%;
+    padding: 4px;
+    border-radius: 2px;
+    border: 2px solid #0eeb9d;
+    margin-bottom: 6px;
+    box-sizing: border-box;
+}
+
+#form-user button {
+    display: block;
+    width: 100%;
+    padding: 6px;
+    border: 2px solid #0eeb9d;
+    border-radius: 6px;
+    background-color: #25a477;
+    color: #fff;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/*formulario de tarea*/
+#btn_register{
+    width: 200px;
+    padding: 4px;
+    border-radius: 3px;
+    border: 2px solid #f1c274;
+    margin-bottom: 20px;
+}
+#form_blog p {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#form_blog {
+    background-color: #0eeb9d;
+    padding: 12px;
+    box-shadow: 0px 0px 12px #009;
+    border: 2px solid #009;
+    border-radius: 12px;
+    width: 300px;
+    margin: 20px auto; 
+    text-align: left;  
+}
+
+#form_blog label {
+    display: block;
+    margin: 8px 0 4px;
+    font-weight: bold;
+}
+
+#form_blog input,
+#form_blog textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 6px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    border: 2px solid #f1c274;
+    outline: none;
+}
+
+#form_blog input[type="submit"] {
+    width: 120px;
+    margin: 10px auto;
+    display: block;
+    color: #fff;
+    padding: 6px;
+    background-color: #900;
+    border: none;
+    cursor: pointer;
+}
+
+/*listado de tareas*/
+.list_tareas{
+    margin-top: 20px;
+    border-radius: 6px;
+    border: 2px solid #f1c274;
+    box-shadow: 0px 0px 12px #f1c274;
+    padding: 6px;
+}
+h2{
+    text-align: center;
+    text-align: center;
+    font-size: 27px;
+    color: #009;
+    text-shadow: 2px 2px 6px #f1c274;
+}
+table{
+    box-shadow: 0px 0px 12px #009;
+    width: 100%;
+}
+th{
+    background-color: #0eeb9d;
+}
+tr{
+    background-color: #96d7df;
+}
+#datos-user{
+    width: 100%;
+    padding: 5px;
+}
+
+#datos-user li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+    color: #009;
+    padding: 5px 0;
+}
+#datos-user button:first-child{
+    background-color: #28c28c;
+    border-radius: 6px;
+    border: 2px solid #0eeb9d;
+}
+#datos-user button:hover{
+    box-shadow:0px 0px 12px #0eeb9d;
+}
+#datos-user button:last-child{
+    background-color: #c44646;
+    border: 2px solid #0eeb9d;
+    border-radius: 6px;
+}
+.btn-blog{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+    color: #009;
+    padding: 5px 0;
+}
+.btn-blog button:first-child{
+    background-color: #28c28c;
+    border-radius: 6px;
+    border: 2px solid #0eeb9d;
+}
+.btn-blog button:hover{
+    box-shadow:0px 0px 12px #0eeb9d;
+}
+.btn-blog button:last-child{
+    background-color: #c44646;
+    border: 2px solid #0eeb9d;
+    border-radius: 6px;
+}
