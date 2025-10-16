@@ -22,16 +22,22 @@ Este proyecto es una aplicación web tipo **To-Do List** donde cada usuario pued
 ---
 
 ## 📁 Estructura del proyecto
-├── public/                 # Archivos estáticos
-│   ├── css/                #Estilos CSS
-│   └── html/               # Páginas HTML
-│   └── js/                 # Scripts frontend
-│   └── imagenes/           # Imágenes del sitio
-├── css/
-│   └── styles.css          # Estilos principales
+```bash
+├── public/              # Archivos estáticos
+│   ├── css/             # Estilos CSS
+│   ├── html/            # Páginas HTML
+│   ├── js/              # Scripts frontend
+│   └── imagenes/        # Imágenes del sitio
+│
 ├── database/
-│   └── blog_personal.sql   # Copiar y pegar en phpMyAdmin o usar Importar
-└── server.js → Archivo principal del servidor
+│   └── blog_personal.sql  # Script para crear la base de datos en MySQL
+│
+├── .gitignore
+├── package.json
+├── package-lock.json
+└── server.js            # Archivo principal del servidor
+```
+
 
 ---
 
